@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrack AI",
+  "description": "Carbon Footprint Awareness Platform to calculate and track your environmental impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
